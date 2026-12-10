@@ -9,7 +9,7 @@ To this end, we performed composite analyses of surface temperature and sea-leve
 The impact on temperature was assessed using an area-weighted mean (across Europe: 35–70° N, 10° W–40° E). Changes in sea-level pressure were assessed using the station-based NAO index (Azores – Iceland).     
 To test for statistical significance, Monte Carlo simulations were performed using 2,000 random pseudo-composites. This was done to preserve the distribution of eruption start months.
 ## Purpose
-This project was completed as part of the "Climatology III (Climate variability and change)" course at the University of Bern during the fall semester of 2026. The results were presented during a poster session. 
+This project was completed as part of the "Climatology III (Climate variability and change)" course at the University of Bern during the fall semester of 2026. The results were presented during a poster session on the 11.12.2026. 
 ## Contents
 This repository contains the data as well as the evaluation and analysis of our work.  
 * The "Data" folder contains the volcanic eruptions catalogue we used for our analysis. 
