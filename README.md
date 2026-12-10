@@ -18,7 +18,7 @@ This repository contains the some of the data as well as the evaluation and anal
 ## Reproducing the analysis
 * **Data:** the underlying climate data (the ModE-RA paleo-reanalysis) is not included because the files are too large for GitHub. To download ModE-RA, see Valler et al. (2024): https://doi.org/10.1038/s41597-023-02733-8. The two NetCDF files needed are:
   - `ModE-RA_ensmean_temp2_abs_1420-2009.nc`
-  - `ModE-RA_ensmean_slp_abs_1420-2009.nc`
+  - `ModE-RA_ensmean_slp_abs_1420-2009.nc`  
   Place both files in the `data/` folder next to `icelandic_eruptions.csv`.
 * **Running the scripts:** Open each script and edit the `os.chdir(...)` line at the top so it points to your local copy of the repository root. The scripts can be run independently, except the two supplementary analyses, which must be run in this order:
   1. `scripts/T2m_supplementary analyses.py`
